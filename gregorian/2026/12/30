@@ -1,0 +1,73 @@
+{
+  "arrivals": {
+    "KRU2686": {
+      "flight_number": "KRU2686",
+      "airline": {
+        "en": "Karun Airlines",
+        "fa": "کارون"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T18:30:00",
+      "estimated": null,
+      "actual": "2026-12-30T18:30:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
+      "board_status": {
+        "en": null,
+        "fa": "نشست18:30 | پایان دریافت بار"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T20:45:02+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  },
+  "departures": {
+    "KRU2687": {
+      "flight_number": "KRU2687",
+      "airline": {
+        "en": "Karun Airlines",
+        "fa": "کارون"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T19:50:00",
+      "estimated": null,
+      "actual": "2026-12-30T19:45:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "پروازکرد19:45"
+      },
+      "gate": null,
+      "check_in_text": "5-6",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T20:45:02+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
+}
