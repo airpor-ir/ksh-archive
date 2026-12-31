@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "KRU2686": {
+      "flight_number": "KRU2686",
+      "registration": "EP-NFE",
+      "type": null,
+      "icao24": "7338c5",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "KRU2687": {
+      "flight_number": "KRU2687",
+      "registration": "EP-NFE",
+      "type": null,
+      "icao24": "7338c5",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
