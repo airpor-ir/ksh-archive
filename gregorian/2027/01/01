@@ -90,12 +90,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست13:05 | دریافت بار"
+        "fa": "نشست13:05 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -136,6 +136,31 @@
               {
                 "en": null,
                 "fa": "نشست13:05 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T14:41:31+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست13:05 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست13:05 | پایان دریافت بار"
               }
             ]
           }
@@ -347,15 +372,15 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T13:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T14:05:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد14:05"
       },
       "gate": null,
       "check_in_text": null,
@@ -365,7 +390,37 @@
       "first_seen": "2026-12-31T20:01:38+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:41:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T14:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد14:05"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SHI4359": {
       "flight_number": "SHI4359",
