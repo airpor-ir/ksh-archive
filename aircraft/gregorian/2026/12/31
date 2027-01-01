@@ -1,0 +1,50 @@
+{
+  "arrivals": {
+    "AXV7728": {
+      "flight_number": "AXV7728",
+      "registration": "EP-AXE",
+      "type": "B735",
+      "icao24": "730705",
+      "tracked_from": "2026-12-31T07:18:13+03:30",
+      "tracked_to": "2026-12-31T07:18:13+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SJT8606": {
+      "flight_number": "SJT8606",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "AXV7729": {
+      "flight_number": "AXV7729",
+      "registration": "EP-AXE",
+      "type": "B735",
+      "icao24": "730705",
+      "tracked_from": "2026-12-31T10:15:32+03:30",
+      "tracked_to": "2026-12-31T10:15:32+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SJT8607": {
+      "flight_number": "SJT8607",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
