@@ -1,0 +1,9 @@
+direction,id,date,flight_number,registration,aircraft_type,icao24,tracked_from,tracked_to,sources
+arrivals,KRU2686,2026-12-30,KRU2686,EP-NFE,,7338c5,,,board THR
+departures,KRU2687,2026-12-30,KRU2687,EP-NFE,,7338c5,,,board THR
+arrivals,AXV7728,2026-12-31,AXV7728,EP-AXE,B735,730705,2026-12-31T07:18:13+03:30,2026-12-31T07:18:13+03:30,flightradar24
+arrivals,SJT8606,2026-12-31,SJT8606,EP-JEK,,7328ab,,,board THR
+departures,AXV7729,2026-12-31,AXV7729,EP-AXE,B735,730705,2026-12-31T10:15:32+03:30,2026-12-31T10:15:32+03:30,flightradar24
+departures,SJT8607,2026-12-31,SJT8607,EP-JEK,,7328ab,,,board THR
+arrivals,SJT8606,2027-01-01,SJT8606,EP-JET,,7328b4,,,board THR
+departures,SJT8607,2027-01-01,SJT8607,EP-JET,,7328b4,,,board THR
