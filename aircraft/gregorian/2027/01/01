@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "SJT8606": {
+      "flight_number": "SJT8606",
+      "registration": "EP-JET",
+      "type": null,
+      "icao24": "7328b4",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "SJT8607": {
+      "flight_number": "SJT8607",
+      "registration": "EP-JET",
+      "type": null,
+      "icao24": "7328b4",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
