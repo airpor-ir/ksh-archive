@@ -13,15 +13,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T10:40:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T10:50:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست10:50 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -29,7 +32,44 @@
       "first_seen": "2026-12-31T17:51:33+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:03:43+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T10:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست10:50 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SJT8606": {
       "flight_number": "SJT8606",
@@ -44,15 +84,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T12:15:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T13:05:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست13:05 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -60,7 +103,44 @@
       "first_seen": "2026-12-31T18:31:54+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:03:43+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T13:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست13:05 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SHI4374": {
       "flight_number": "SHI4374",
@@ -217,6 +297,39 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T20:01:38+03:30",
+      "last_seen": "2027-01-01T02:01:41+03:30",
+      "gone_at": "2027-01-01T14:03:43+03:30",
+      "history": []
+    },
+    "SHI4375": {
+      "flight_number": "SHI4375",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Kish",
+        "fa": "كيش"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T11:40:00",
+      "estimated": null,
+      "actual": "2027-01-01T11:55:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "پروازکرد11:55"
+      },
+      "gate": null,
+      "check_in_text": "1-2",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2027-01-01T14:03:43+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
@@ -331,7 +444,7 @@
         "fa": "تهران"
       },
       "flight_type": "domestic",
-      "scheduled": "2027-01-01T19:50:00",
+      "scheduled": "2027-01-01T19:30:00",
       "estimated": null,
       "actual": null,
       "dispatch_status": {
@@ -351,7 +464,17 @@
       "first_seen": "2027-01-01T02:01:41+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T14:03:43+03:30",
+          "changes": {
+            "scheduled": [
+              "2027-01-01T19:50:00",
+              "2027-01-01T19:30:00"
+            ]
+          }
+        }
+      ]
     },
     "PRS4447": {
       "flight_number": "PRS4447",
